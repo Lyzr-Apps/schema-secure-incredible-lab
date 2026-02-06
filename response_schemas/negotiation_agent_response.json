@@ -1,0 +1,55 @@
+{
+  "agent_name": "Negotiation Agent",
+  "agent_id": "698589eba791e6e318b8de61",
+  "agent_purpose": "price_negotiation",
+  "description": "Conducts autonomous price negotiations between buyers and sellers, managing multi-turn conversations to reach mutually acceptable prices",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "negotiation_status": "string",
+      "current_price": "number",
+      "message_to_buyer": "string",
+      "message_to_seller": "string",
+      "round_number": "number",
+      "next_action": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "negotiation_status": "counteroffer_made",
+      "current_price": 410,
+      "message_to_buyer": "Thank you for your offer of \u20b9380. The seller has listed the calculator at \u20b9450, and while your offer is appreciated, it is a bit below what the seller is looking for. I can make a counteroffer of \u20b9410, which brings us closer to your budget and the seller\u2019s expectations. Would you be willing to proceed at this price?",
+      "message_to_seller": "The buyer has offered \u20b9380 for your calculator (listing price: \u20b9450). Considering your minimum acceptable price and the buyer\u2019s interest, a fair counteroffer of \u20b9410 is being proposed to keep the negotiation progressing. Awaiting the buyer's response.",
+      "round_number": 1,
+      "next_action": "Await buyer\u2019s response to the \u20b9410 counteroffer."
+    },
+    "metadata": {
+      "agent_name": "Negotiation Agent",
+      "timestamp": "2024-06-13T11:33:20Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:30:23.994713",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "negotiation_status": "counteroffer_made",
+      "current_price": 410,
+      "message_to_buyer": "Thank you for your offer of \u20b9380. The seller has listed the calculator at \u20b9450, and while your offer is appreciated, it is a bit below what the seller is looking for. I can make a counteroffer of \u20b9410, which brings us closer to your budget and the seller\u2019s expectations. Would you be willing to proceed at this price?",
+      "message_to_seller": "The buyer has offered \u20b9380 for your calculator (listing price: \u20b9450). Considering your minimum acceptable price and the buyer\u2019s interest, a fair counteroffer of \u20b9410 is being proposed to keep the negotiation progressing. Awaiting the buyer's response.",
+      "round_number": 1,
+      "next_action": "Await buyer\u2019s response to the \u20b9410 counteroffer."
+    },
+    "metadata": {
+      "agent_name": "Negotiation Agent",
+      "timestamp": "2024-06-13T11:33:20Z"
+    }
+  },
+  "test_passed": true
+}

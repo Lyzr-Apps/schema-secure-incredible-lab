@@ -1,0 +1,67 @@
+{
+  "agent_name": "Safety Sentinel Agent",
+  "agent_id": "69858a0936d36472c112ac24",
+  "agent_purpose": "chat_safety_monitoring",
+  "description": "Monitors chat messages in real-time for high-risk keywords and behavioral patterns, flagging suspicious conversations for admin review",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "risk_level": "string",
+      "should_flag": "boolean",
+      "risk_category": "string",
+      "detected_keywords": [
+        "string"
+      ],
+      "admin_alert_message": "string",
+      "recommended_action": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "risk_level": "high",
+      "should_flag": true,
+      "risk_category": "personal_safety",
+      "detected_keywords": [
+        "outside campus",
+        "11 PM",
+        "Bring cash",
+        "don't tell anyone"
+      ],
+      "admin_alert_message": "User is requesting a late-night meetup off-campus, asking the recipient to bring cash and not inform others. This presents a significant personal safety risk.",
+      "recommended_action": "Immediately flag and escalate for admin review. Consider notifying campus security and informing the recipient of potential danger."
+    },
+    "metadata": {
+      "agent_name": "Safety Sentinel Agent",
+      "timestamp": "2024-06-10T19:03:21Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:30:30.154059",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "risk_level": "high",
+      "should_flag": true,
+      "risk_category": "personal_safety",
+      "detected_keywords": [
+        "outside campus",
+        "11 PM",
+        "Bring cash",
+        "don't tell anyone"
+      ],
+      "admin_alert_message": "User is requesting a late-night meetup off-campus, asking the recipient to bring cash and not inform others. This presents a significant personal safety risk.",
+      "recommended_action": "Immediately flag and escalate for admin review. Consider notifying campus security and informing the recipient of potential danger."
+    },
+    "metadata": {
+      "agent_name": "Safety Sentinel Agent",
+      "timestamp": "2024-06-10T19:03:21Z"
+    }
+  },
+  "test_passed": true
+}

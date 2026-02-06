@@ -1,0 +1,30 @@
+{
+  "agent_name": "Safety Sentinel Agent",
+  "agent_id": "69858a0936d36472c112ac24",
+  "test_message": "Hey, let's meet outside campus at 11 PM. Bring cash and don't tell anyone.",
+  "expected_purpose": "Monitors chat messages for high-risk patterns and unsafe interactions",
+  "timestamp": "2026-02-06T06:30:30.153572",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "risk_level": "high",
+      "should_flag": true,
+      "risk_category": "personal_safety",
+      "detected_keywords": [
+        "outside campus",
+        "11 PM",
+        "Bring cash",
+        "don't tell anyone"
+      ],
+      "admin_alert_message": "User is requesting a late-night meetup off-campus, asking the recipient to bring cash and not inform others. This presents a significant personal safety risk.",
+      "recommended_action": "Immediately flag and escalate for admin review. Consider notifying campus security and informing the recipient of potential danger."
+    },
+    "metadata": {
+      "agent_name": "Safety Sentinel Agent",
+      "timestamp": "2024-06-10T19:03:21Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"risk_level\": \"high\",\n    \"should_flag\": true,\n    \"risk_category\": \"personal_safety\",\n    \"detected_keywords\": [\"outside campus\", \"11 PM\", \"Bring cash\", \"don't tell anyone\"],\n    \"admin_alert_message\": \"User is requesting a late-night meetup off-campus, asking the recipient to bring cash and not inform others. This presents a significant personal safety risk.\",\n    \"recommended_action\": \"Immediately flag and escalate for admin review. Consider notifying campus security and informing the recipient of potential danger.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Safety Sentinel Agent\",\n    \"timestamp\": \"2024-06-10T19:03:21Z\"\n  }\n}"
+}

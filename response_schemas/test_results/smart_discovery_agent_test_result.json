@@ -1,0 +1,58 @@
+{
+  "agent_name": "Smart Discovery Agent",
+  "agent_id": "69858a2a36d36472c112ac25",
+  "test_message": "I need a Casio scientific calculator under \u20b9500 near Block C hostel",
+  "expected_purpose": "Natural language product search with location-based alerts",
+  "timestamp": "2026-02-06T06:30:38.347810",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "search_results": [
+        {
+          "product_id": "240512c001",
+          "title": "Casio FX-82ES Plus Scientific Calculator",
+          "price": 450,
+          "condition": "used",
+          "location": "Block C hostel",
+          "distance_km": 0.1,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c002",
+          "title": "Casio FX-991MS Scientific Calculator",
+          "price": 480,
+          "condition": "gently used",
+          "location": "Block D hostel",
+          "distance_km": 0.35,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c003",
+          "title": "Casio FX-350MS Calculator",
+          "price": 390,
+          "condition": "used",
+          "location": "Academic Block near Block C",
+          "distance_km": 0.5,
+          "availability": "available"
+        }
+      ],
+      "alert_created": false,
+      "alert_id": null,
+      "search_criteria": {
+        "category": "electronics",
+        "max_price": 500,
+        "condition": "",
+        "location_radius_km": 1
+      },
+      "total_results": 3,
+      "message_to_user": "Found 3 Casio scientific calculators under \u20b9500 near Block C hostel. If you want to be notified when more become available, let me know!"
+    },
+    "metadata": {
+      "agent_name": "Smart Discovery Agent",
+      "timestamp": "2024-06-13T13:50:15Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"search_results\": [\n      {\n        \"product_id\": \"240512c001\",\n        \"title\": \"Casio FX-82ES Plus Scientific Calculator\",\n        \"price\": 450,\n        \"condition\": \"used\",\n        \"location\": \"Block C hostel\",\n        \"distance_km\": 0.1,\n        \"availability\": \"available\"\n      },\n      {\n        \"product_id\": \"240512c002\",\n        \"title\": \"Casio FX-991MS Scientific Calculator\",\n        \"price\": 480,\n        \"condition\": \"gently used\",\n        \"location\": \"Block D hostel\",\n        \"distance_km\": 0.35,\n        \"availability\": \"available\"\n      },\n      {\n        \"product_id\": \"240512c003\",\n        \"title\": \"Casio FX-350MS Calculator\",\n        \"price\": 390,\n        \"condition\": \"used\",\n        \"location\": \"Academic Block near Block C\",\n        \"distance_km\": 0.5,\n        \"availability\": \"available\"\n      }\n    ],\n    \"alert_created\": false,\n    \"alert_id\": null,\n    \"search_criteria\": {\n      \"category\": \"electronics\",\n      \"max_price\": 500,\n      \"condition\": \"\",\n      \"location_radius_km\": 1\n    },\n    \"total_results\": 3,\n    \"message_to_user\": \"Found 3 Casio scientific calculators under \u20b9500 near Block C hostel. If you want to be notified when more become available, let me know!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Smart Discovery Agent\",\n    \"timestamp\": \"2024-06-13T13:50:15Z\"\n  }\n}"
+}

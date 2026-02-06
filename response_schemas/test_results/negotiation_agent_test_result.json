@@ -1,0 +1,25 @@
+{
+  "agent_name": "Negotiation Agent",
+  "agent_id": "698589eba791e6e318b8de61",
+  "test_message": "I'm interested in buying this calculator listed at \u20b9450. I'd like to offer \u20b9380.",
+  "expected_purpose": "Conducts autonomous price negotiations between buyers and sellers",
+  "timestamp": "2026-02-06T06:30:23.994063",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "negotiation_status": "counteroffer_made",
+      "current_price": 410,
+      "message_to_buyer": "Thank you for your offer of \u20b9380. The seller has listed the calculator at \u20b9450, and while your offer is appreciated, it is a bit below what the seller is looking for. I can make a counteroffer of \u20b9410, which brings us closer to your budget and the seller\u2019s expectations. Would you be willing to proceed at this price?",
+      "message_to_seller": "The buyer has offered \u20b9380 for your calculator (listing price: \u20b9450). Considering your minimum acceptable price and the buyer\u2019s interest, a fair counteroffer of \u20b9410 is being proposed to keep the negotiation progressing. Awaiting the buyer's response.",
+      "round_number": 1,
+      "next_action": "Await buyer\u2019s response to the \u20b9410 counteroffer."
+    },
+    "metadata": {
+      "agent_name": "Negotiation Agent",
+      "timestamp": "2024-06-13T11:33:20Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"negotiation_status\": \"counteroffer_made\",\n    \"current_price\": 410,\n    \"message_to_buyer\": \"Thank you for your offer of \u20b9380. The seller has listed the calculator at \u20b9450, and while your offer is appreciated, it is a bit below what the seller is looking for. I can make a counteroffer of \u20b9410, which brings us closer to your budget and the seller\u2019s expectations. Would you be willing to proceed at this price?\",\n    \"message_to_seller\": \"The buyer has offered \u20b9380 for your calculator (listing price: \u20b9450). Considering your minimum acceptable price and the buyer\u2019s interest, a fair counteroffer of \u20b9410 is being proposed to keep the negotiation progressing. Awaiting the buyer's response.\",\n    \"round_number\": 1,\n    \"next_action\": \"Await buyer\u2019s response to the \u20b9410 counteroffer.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Negotiation Agent\",\n    \"timestamp\": \"2024-06-13T11:33:20Z\"\n  }\n}"
+}

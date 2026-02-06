@@ -1,0 +1,54 @@
+{
+  "workflow_name": "UniDeal AI Layer",
+  "workflow_type": "multiple_independent_agents",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "698589eba791e6e318b8de61",
+      "agent_name": "Negotiation Agent",
+      "agent_type": "independent",
+      "description": "Conducts autonomous price negotiations between buyers and sellers within pre-configured thresholds, managing multi-turn conversations to reach mutually acceptable prices",
+      "trigger": "Start AI Negotiation button on Product Detail Screen",
+      "input_node": "negotiate_input",
+      "agent_node": "negotiation_agent",
+      "output_node": "negotiate_output",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "response_schema": "response_schemas/negotiation_agent_response.json"
+    },
+    {
+      "agent_id": "69858a0936d36472c112ac24",
+      "agent_name": "Safety Sentinel Agent",
+      "agent_type": "independent",
+      "description": "Monitors all 1-to-1 chat messages in real-time, analyzing text for high-risk keywords and behavioral patterns, flagging suspicious conversations for admin review",
+      "trigger": "Webhook trigger on new chat message",
+      "input_node": "chat_webhook_input",
+      "agent_node": "safety_sentinel_agent",
+      "output_node": "safety_output",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "response_schema": "response_schemas/safety_sentinel_agent_response.json"
+    },
+    {
+      "agent_id": "69858a2a36d36472c112ac25",
+      "agent_name": "Smart Discovery Agent",
+      "agent_type": "independent",
+      "description": "Interprets natural language product requests, extracts search criteria, queries product database, and creates persistent location-based alerts for users",
+      "trigger": "Find for Me button on Discovery Screen",
+      "input_node": "discovery_input",
+      "agent_node": "smart_discovery_agent",
+      "output_node": "discovery_output",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "response_schema": "response_schemas/smart_discovery_agent_response.json"
+    }
+  ],
+  "total_agents": 3,
+  "status": "completed"
+}

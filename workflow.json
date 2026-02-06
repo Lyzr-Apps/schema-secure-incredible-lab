@@ -1,0 +1,98 @@
+{
+  "workflow_name": "UniDeal AI Layer",
+  "workflow_type": "multiple_independent_agents",
+  "description": "Intelligent campus marketplace with three independent agents: Negotiation Agent for autonomous price negotiations, Safety Sentinel Agent for real-time chat monitoring, and Smart Discovery Agent for natural language product search with location-based alerts",
+  "nodes": [
+    {
+      "id": "negotiate_input",
+      "type": "Input",
+      "label": "Negotiate Button - Product Detail Screen",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "negotiation_agent",
+      "type": "Agent",
+      "label": "Negotiation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698589eba791e6e318b8de61"
+    },
+    {
+      "id": "negotiate_output",
+      "type": "Output",
+      "label": "Price Agreement/Counteroffer",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "chat_webhook_input",
+      "type": "Input",
+      "label": "Chat Webhook - New Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "safety_sentinel_agent",
+      "type": "Agent",
+      "label": "Safety Sentinel Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69858a0936d36472c112ac24"
+    },
+    {
+      "id": "safety_output",
+      "type": "Output",
+      "label": "Flag Status to Admin",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "discovery_input",
+      "type": "Input",
+      "label": "Find for Me - Discovery Screen",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "smart_discovery_agent",
+      "type": "Agent",
+      "label": "Smart Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69858a2a36d36472c112ac25"
+    },
+    {
+      "id": "discovery_output",
+      "type": "Output",
+      "label": "Search Results + Alert Confirmation",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "negotiate_input",
+      "target": "negotiation_agent"
+    },
+    {
+      "source": "negotiation_agent",
+      "target": "negotiate_output"
+    },
+    {
+      "source": "chat_webhook_input",
+      "target": "safety_sentinel_agent"
+    },
+    {
+      "source": "safety_sentinel_agent",
+      "target": "safety_output"
+    },
+    {
+      "source": "discovery_input",
+      "target": "smart_discovery_agent"
+    },
+    {
+      "source": "smart_discovery_agent",
+      "target": "discovery_output"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-02-06T00:00:00Z",
+    "total_agents": 3,
+    "total_nodes": 9,
+    "total_edges": 6,
+    "provider": "OpenAI",
+    "base_model": "gpt-4.1"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "agent_name": "Smart Discovery Agent",
+  "agent_id": "69858a2a36d36472c112ac25",
+  "agent_purpose": "product_search_and_alerts",
+  "description": "Interprets natural language product requests, provides intelligent search results, and creates location-based alerts",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "search_results": [
+        {
+          "product_id": "string",
+          "title": "string",
+          "price": "number",
+          "condition": "string",
+          "location": "string",
+          "distance_km": "number",
+          "availability": "string"
+        }
+      ],
+      "alert_created": "boolean",
+      "alert_id": "null",
+      "search_criteria": {
+        "category": "string",
+        "max_price": "number",
+        "condition": "string",
+        "location_radius_km": "number"
+      },
+      "total_results": "number",
+      "message_to_user": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "search_results": [
+        {
+          "product_id": "240512c001",
+          "title": "Casio FX-82ES Plus Scientific Calculator",
+          "price": 450,
+          "condition": "used",
+          "location": "Block C hostel",
+          "distance_km": 0.1,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c002",
+          "title": "Casio FX-991MS Scientific Calculator",
+          "price": 480,
+          "condition": "gently used",
+          "location": "Block D hostel",
+          "distance_km": 0.35,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c003",
+          "title": "Casio FX-350MS Calculator",
+          "price": 390,
+          "condition": "used",
+          "location": "Academic Block near Block C",
+          "distance_km": 0.5,
+          "availability": "available"
+        }
+      ],
+      "alert_created": false,
+      "alert_id": null,
+      "search_criteria": {
+        "category": "electronics",
+        "max_price": 500,
+        "condition": "",
+        "location_radius_km": 1
+      },
+      "total_results": 3,
+      "message_to_user": "Found 3 Casio scientific calculators under \u20b9500 near Block C hostel. If you want to be notified when more become available, let me know!"
+    },
+    "metadata": {
+      "agent_name": "Smart Discovery Agent",
+      "timestamp": "2024-06-13T13:50:15Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:30:38.348370",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "search_results": [
+        {
+          "product_id": "240512c001",
+          "title": "Casio FX-82ES Plus Scientific Calculator",
+          "price": 450,
+          "condition": "used",
+          "location": "Block C hostel",
+          "distance_km": 0.1,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c002",
+          "title": "Casio FX-991MS Scientific Calculator",
+          "price": 480,
+          "condition": "gently used",
+          "location": "Block D hostel",
+          "distance_km": 0.35,
+          "availability": "available"
+        },
+        {
+          "product_id": "240512c003",
+          "title": "Casio FX-350MS Calculator",
+          "price": 390,
+          "condition": "used",
+          "location": "Academic Block near Block C",
+          "distance_km": 0.5,
+          "availability": "available"
+        }
+      ],
+      "alert_created": false,
+      "alert_id": null,
+      "search_criteria": {
+        "category": "electronics",
+        "max_price": 500,
+        "condition": "",
+        "location_radius_km": 1
+      },
+      "total_results": 3,
+      "message_to_user": "Found 3 Casio scientific calculators under \u20b9500 near Block C hostel. If you want to be notified when more become available, let me know!"
+    },
+    "metadata": {
+      "agent_name": "Smart Discovery Agent",
+      "timestamp": "2024-06-13T13:50:15Z"
+    }
+  },
+  "test_passed": true
+}
